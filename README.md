@@ -9,6 +9,8 @@ A standalone, zero-runtime-dependency C++ wrapper around NCBI's IgBLAST.
 
 This tool embeds the `igblastn` executable, human IMGT compiled databases, and auxiliary files directly into a single C++ executable. At runtime, it securely extracts the environment to a temporary directory, runs IgBLAST against an input FASTA file or direct sequence string, and outputs an enriched AIRR TSV format (adding V/D/J families and CDR3 amino acid lengths).
 
+See how the wrapper fits into immune repertoire analysis in the [C++ IgBLAST Wrapper portfolio write-up](https://smhamidi.com/projects/cpp-igblast-wrapper).
+
 ## Features
 * **Zero Runtime Dependencies**: IgBLAST and all required human databases are embedded directly in the binary.
 * **Multi-Platform Support**: Automatically detects and embeds the correct binary for Linux (x86_64) or macOS (Intel x86_64 & Apple Silicon via Rosetta 2).
